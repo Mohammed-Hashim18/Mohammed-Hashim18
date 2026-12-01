@@ -15,7 +15,6 @@
 | **Salis AI agent** *(company, private)* | Multi-tenant Arabic RAG support agent with cited answers, human handoff, web and messaging channels, and an eval suite | FastAPI · PostgreSQL + pgvector · Docker · promptfoo |
 | **BON Cafe app** *(company, private)* | Loyalty and ordering app with OTP and biometric sign-in, RTL, integration tests, CI/CD to both stores | Flutter · Patrol · fastlane |
 | **[LearnThroughGames](https://github.com/Mohammed-Hashim18/LearnThroughGames)** | Open-source companion that brings your study material into the games you play | TypeScript · pnpm · Turborepo · CI |
-| **[DropDL](https://github.com/Mohammed-Hashim18/DropDL)** | Desktop app to download, convert and edit video and audio, in English and Arabic | yt-dlp · FFmpeg |
 | **Maktaba** *(client, private)* | Offline Arabic library-management system for a university library, 225+ tests, licensed build | TypeScript · Hono · Drizzle · SQLite |
 | **Matajer Hadramout** *(partnership, private)* | Store-first marketplace for Seiyun | Flutter · Supabase |
 
